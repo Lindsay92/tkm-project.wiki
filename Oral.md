@@ -27,7 +27,7 @@
 * Infrastructure et architecture (hébergement)
 * Diagramme de séquence
 
-## Implémentation
+## Implémentation:
 * Projet front end (screenshot de l'architecture de mon projet sur vscode, explication sur le rangement de mon code)
 * Single page application: index.html (explication déjà dans slide architecture)
 * Initialisation du front: main.js
@@ -44,14 +44,16 @@
 * MPD: instruction SQL qui va créer un modèle physique de notre bdd + exemple CREATE TABLE, parler clé primaire et étrangère
 * Autorisation et authentification: JWT/signature symétrique/durée illimitée/session storage/identifiant&rôle et payload)
 
-## Tests
+## Tests:
+* TDD
+* Tests unitaires
 
 ## Résolutions de problèmes: 
 * un bug ou un besoin d'une problématique nouvelle, comment résoudre avec screenshot: google avec surlignement en jaune les mots clés, la date..., implémentation de la solution
 
-## Démos de l'application
+## Démos de l'application:
 * Scénario, voir si responsive
 
-## Conclusion
+## Conclusion:
 * Résumé
 * SG
