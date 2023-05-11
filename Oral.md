@@ -1,3 +1,11 @@
+oral1:
+sign in, sign up,
+welcome... btn logout,
+create,
+update,
+"search",
+delete,
+
 * Pitch présentation en anglais : qui je suis ? pourquoi je suis là ? résumé du projet.
 * Sommaire: besoins/conception/implémentation/tests/résolution de pb/démos/conclusion
 * Slide 3: (optionnel) petit rappel du projet
