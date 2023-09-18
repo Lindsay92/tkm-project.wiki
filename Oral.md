@@ -45,7 +45,7 @@ delete,
 * Communication avec le back end: Axios mieux les fetch en natif. Exemple les interceptors qui seront appelés à chaque fois por stocker les tokens
 * API: extrait des packages: screenshot organisation du back, structure
 * Controller
-* DTO(inputs): contraintes des validations qui permet de mettre des contraintes dans mes endpoints
+* DTO(inputs): contraintes des validations qui permettent de mettre des contraintes dans mes endpoints
 * Service: ex méthode create/explication @Transactional
 * Entity: mapping avec les tables et les colonnes de mes tables avec entité
 * Repository: traduction des requêtes SQL, dernières couches avant d'accéder à la bdd
