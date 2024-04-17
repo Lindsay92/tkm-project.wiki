@@ -10,5 +10,3 @@ With a diversity activities, we can live a exceptionnal experience : walking in 
 
 This application will help tourists, or people living of the territory, to discover or discover again the richness of French Guiana with activities, good plans, meetings with people...
 
-
-"sous un climat tropical humide, la Guyane, ce département d'Outre-mer situé prés de l'équateur, est couverte de 90% par la forêt primaire. Elle abrite une incroyable biodiversité faisant l'objet de mesures de protection  au sein du massif forestier amazonien, malgré des menaces comme l'orpaillage ou la déforestation. La forêt guyanaise présente de multiple visages, en fonction du sol, de l'altitude, du réseau hydrographique, de l'histoire écologique et climatique. Un seul hectare de forêt guyanaise renferme généralement plus d'espèces d'arbres différentes que n'emporte toute la flore de l'hexagone."
