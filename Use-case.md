@@ -5,4 +5,3 @@ _A modeling language which model the outline of a site. We can see the actions o
 | Member  | Admin | User|
 | :--------------- |:---------------:| ---------:|
 
-![image](https://github.com/Lindsay92/tkm-project/assets/88188227/99ddbbfa-1dad-408c-a909-97c333e08d2e)
