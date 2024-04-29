@@ -14,11 +14,3 @@ This transformation means:
 2. the "ID" becomes a "primary key". It helps to identify in unique way a table registration. In consequence, the keys value are necessary and not null.
 3. my "properties" become "attributs" of the relation.
 4. there are "stangers keys" which are initially an ID of my MCD and help to connect the tables and garanty the data consistency.
-
-MCD
-
-![image](https://user-images.githubusercontent.com/88188227/222510892-d1bed1b7-858d-40b2-9dcd-314b7cf5d223.png)
-
-MLD
-
-![image](https://user-images.githubusercontent.com/88188227/222511066-efe055b6-39ad-4a08-9002-1b0996acbcf7.png)
