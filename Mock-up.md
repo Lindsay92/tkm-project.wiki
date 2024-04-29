@@ -29,3 +29,6 @@ As defined in the graphic charter, we are going to use "Indie Flower, cursive" f
 
 ## Mobile
 Marketing strategy consisting of the use of mobile or tablet in the context of access to information. This is an essential concept since websites are mainly consulted on smartphones.
+
+## Site map
+The sitemap comes in the form of a diagram organizing the pages of my site into headings and defining the different levels of navigation.
