@@ -26,3 +26,6 @@ Bootstrap is a free, open source, front-end development framework for the creati
 Although we do not create the graphic charter, Bootstrap will help us create our static mockup.
 
 As defined in the graphic charter, we are going to use "Indie Flower, cursive" for the brand "Oswald, sans-serif" for the title of second level in Google Fonts for the font family.
+
+## Mobile
+Marketing strategy consisting of the use of mobile or tablet in the context of access to information. This is an essential concept since websites are mainly consulted on smartphones.
